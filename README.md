@@ -17,6 +17,10 @@
   <img src="circuit_diagram/interfacing_adxl335_esp32.png" alt="Fritzing wiring diagram: ADXL335 breakout connected to an ESP32 DevKit" width="800">
 </p>
 
+<p align="center">
+  Editable Fritzing file: <a href="circuit_diagram/interfacing_adxl335_esp32.fzz"><code>interfacing_adxl335_esp32.fzz</code></a>
+</p>
+
 ## ✨ What it does
 
 - Reads the X, Y and Z axes and averages 10 samples per axis to reduce noise
@@ -154,7 +158,8 @@ The 1.65 V and 330 mV/g values are typical, and the ESP32 ADC is not perfectly l
 ├── ADXL335_Accelerometer_with_ESP32/
 │   └── ADXL335_Accelerometer_with_ESP32.ino   # Arduino sketch
 ├── circuit_diagram/
-│   ├── interfacing_adxl335_esp32.png          # Fritzing wiring diagram
+│   ├── interfacing_adxl335_esp32.fzz          # editable Fritzing file
+│   ├── interfacing_adxl335_esp32.png          # wiring diagram image
 │   └── pin_map.svg                            # pin map
 ├── LICENSE
 └── README.md
