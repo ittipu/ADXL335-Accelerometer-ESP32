@@ -33,7 +33,7 @@
 | Qty | Part |
 |:--:|---|
 | 1 | ESP32 DevKit (30-pin) |
-| 1 | ADXL335 breakout, 3-axis analog, ±3 g |
+| 1 | ADXL335 module, 3-axis analog, ±3 g (the video uses a 5-pin module) |
 | 5 | Jumper wires |
 | 1 | USB data cable |
 
@@ -45,15 +45,15 @@
 
 | ADXL335 | ESP32 | Wire in diagram | Purpose |
 |---|---|---|---|
-| **3Vo** or **Vin** (see note) | `3V3` | 🔴 Red | 3.3 V power |
+| **VCC** / **Vin** (see note) | `3V3` | 🔴 Red | 3.3 V power |
 | **GND** | `GND` | ⚫ Black | Common ground |
 | **Xout** | `D34` (GPIO34) | 🟠 Orange | X axis |
 | **Yout** | `D35` (GPIO35) | 🟡 Yellow | Y axis |
 | **Zout** | `D32` (GPIO32) | 🔵 Blue | Z axis |
-| **Test** | not connected | – | Self-test |
+| **ST** / **Test** (if present) | not connected | – | Self-test |
 
 > [!NOTE]
-> **Which power pin?** On a breakout with both pins, like the one in the diagram, `Vin` feeds an onboard 3.3 V regulator and `3Vo` is its output. [Adafruit recommends](https://learn.adafruit.com/adafruit-analog-accelerometer-breakouts/arduino-wiring) connecting **3Vo** to the supply of a 3.3 V board. Feeding 3.3 V into `Vin` can leave the sensor slightly below 3.3 V, which shifts the readings a little. If your module has only one power pin (`VCC` or `Vin`), use that one. Connect only one of them.
+> **Your board may look different from the diagram.** The video uses a 5-pin module with a single power pin (`VCC` or `Vin`). Connect that pin to `3V3`. The Fritzing diagram shows the 7-pin Adafruit board, which also has a `3Vo` pin. On that board, [Adafruit recommends](https://learn.adafruit.com/adafruit-analog-accelerometer-breakouts/arduino-wiring) connecting **3Vo** to the supply of a 3.3 V microcontroller, as drawn. Use only one power pin, and follow the labels printed on your board because the pin order can differ.
 
 > [!TIP]
 > GPIO34, 35 and 32 are all **ADC1** pins, so they keep working if you add Wi-Fi later. On the classic ESP32, `analogRead()` on ADC2 pins is unreliable while Wi-Fi is on.
