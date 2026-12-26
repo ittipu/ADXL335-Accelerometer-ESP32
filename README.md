@@ -30,12 +30,14 @@
 
 ## 🧰 Hardware
 
-| Qty | Part |
-|:--:|---|
-| 1 | ESP32 DevKit (30-pin) |
-| 1 | ADXL335 module, 3-axis analog, ±3 g (the video uses a 5-pin module) |
-| 5 | Jumper wires |
-| 1 | USB data cable |
+| Qty | Part | Buy |
+|:--:|---|---|
+| 1 | ESP32 DevKit (30-pin) | [AliExpress](https://s.click.aliexpress.com/e/_c2IAMVUX) · [Amazon](https://amzn.to/493Wv5A) |
+| 1 | ADXL335 module, 3-axis analog, ±3 g (the video uses a 5-pin module) | [AliExpress](https://s.click.aliexpress.com/e/_c3PWecsa) · [Amazon](https://link.amazon/B00BzJhDx) |
+| 5 | Jumper wires | – |
+| 1 | USB data cable | – |
+
+<sub>Some of these are affiliate links. I may earn a small commission if you buy through them, at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</sub>
 
 ## 🔌 Wiring and pin map
 
